@@ -1,4 +1,4 @@
 == Navigation ==
-* [[https://github.com/StashCat/PlugProtect/wiki|Home]]
+* [[Home | https://github.com/StashCat/PlugProtect/wiki]]
 ** [[https://github.com/StashCat/PlugProtect/wiki/Commands|Commands]]
 ** [[https://github.com/StashCat/PlugProtect/wiki/Permissions|Permissions]]
