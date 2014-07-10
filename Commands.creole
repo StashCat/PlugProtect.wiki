@@ -1,0 +1,14 @@
+All arguments must go after the commands ///pp// or ///plugprotect//.
+
+**NOTICE**: If a player doesn't have permission for a separate command, the in-game help will //not// display it.
+
+|=Argument |=Description |=Version
+|help |Shows all commands. |1.0b
+|reload |Reloads all configuration files. |1.0b
+|set |Begins setting an area. |1.0b
+|create [area_name] |Creates your set area. |1.0b
+|cancel |Cancels setting an area. |1.0b
+|rename [current_name] [new_name] |Renames an area. |1.0b
+|delete [area_name] |Deletes an area. |1.0b
+|list |Lists all areas. |1.0b
+|warp [area_name] |Warps to an area. |1.0b
