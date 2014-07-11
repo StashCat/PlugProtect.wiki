@@ -12,3 +12,7 @@ All arguments must go after the commands ///pp// or ///plugprotect//.
 |delete [area_name] |Deletes an area. |1.0b
 |list |Lists all areas. |1.0b
 |warp [area_name] |Warps to an area. |1.0b
+|modify [area_name] |Changes the bounds of an area. |1.1b
+|setwarp |Sets the warp for the area you are standing in |1.1b
+|[add/remove] [player_name] [area_name] |Adds/removes a player to/from a whitelist of an area. |1.1b
+|[setwelcome/setfarewell] [area_name] |Sets a custom welcome/farewell message for an area. |1.1b
