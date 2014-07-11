@@ -6,10 +6,15 @@ If you want all permissions, just give yourself the //plugprotect.*// node.
 
 |=Permission |=Description |=Parent |=Version
 |plugprotect |Allows the usage of the /pp command |plugprotect.player |1.0b
+|plugprotect.reload |Allows you to reload the configs. |plugprotect.* |1.0b
 |plugprotect.set |Allows the setting of areas |plugprotect.player |1.0b
-|plugprotect.rename |Allows renaming own areas |plugprotect.player |1.0b
-|plugprotect.rename.other |Allows renaming other players' areas |plugprotect.admin |1.0b
-|plugprotect.delete |Allows deleting own areas |plugprotect.player |1.0b
-|plugprotect.delete.other |Allows deleting other players' areas |plugprotect.admin |1.0b
+|plugprotect.rename(.other) |Allows renaming areas |plugprotect.player(/.admin) |1.0b
+|plugprotect.delete(.other) |Allows deleting areas |plugprotect.player(/.admin) |1.0b
 |plugprotect.warp |Allows warping to areas |plugprotect.player |1.0b
 |plugprotect.bypass |Allows bypassing protection of any area |plugprotect.admin |1.0b
+|plugprotect.modify(other) |Allows you to modify an area's bounds |plugprotect.player(/.admin) |1.1b
+|plugprotect.list |Allows you to list all areas |plugprotect.player |1.0b
+|plugprotect.alert |Allows you to get alerted |plugprotect.admin |1.1b
+|plugprotect.setwarp(.other) |Allows you to set the warp for areas |plugprotect.player(/.admin) |1.1b
+|plugprotect.whitelist(.other) |Allows you to whitelist players for an area |plugprotect.player(/.admin) |1.1b
+|plugprotect.setmsg(.other) |Allows you to set custom welcome/farewell messages for areas |plugprotect.player(/.admin) |1.1b
