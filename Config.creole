@@ -1,0 +1,16 @@
+The default config (as of 0.3b) is as follows:
+
+{{{
+send-stats: true
+warn:
+  water: true
+  lava: true
+modules:
+  signs: true
+}}}
+
+|=Node |=Meaning |=Values
+|send-stats |To send anonymous usage stats to mcstats.org or not. |Boolean
+|warn.water |Displaying a warning on water bucket place. |Boolean
+|warn.lava |Displaying a warning on lava bucket place. |Boolean
+|modules.signs |To enable the signs module (private, sell etc.) or not. |Boolean
